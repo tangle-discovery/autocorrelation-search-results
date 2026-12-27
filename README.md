@@ -1,6 +1,6 @@
 # A numerical search for a smaller peak self-convolution
 
-The search tied the published score of 1.502743486709583 and failed to improve it by the required 0.00000001. The objective is the largest coefficient of a nonnegative vector convolved with itself, after normalization for mass and grid spacing. Starting from a coarsened version of the reference, successive linear programs reached about 1.50305 at 2,048 points. At 512 points, four random starts all finished above 1.519. The tables give useful starting values for another search.
+The public reference scores 1.502743486709583 to numerical precision, and the logs report returning it unchanged without supplying the trial vectors. The objective is the largest coefficient of a nonnegative vector convolved with itself, after normalization for mass and grid spacing. Starting from a coarsened version of the reference, successive linear programs reached about 1.50305 at 2,048 points. At 512 points, four random starts all finished above 1.519. The tables give useful starting values for another search.
 
 ## What is not shown
 
